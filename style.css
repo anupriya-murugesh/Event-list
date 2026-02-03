@@ -1,0 +1,161 @@
+:root {
+    --primary: #3d1f47;
+    --accent: #ff6b5c;
+    --background: #f7efe5;
+    --card-bg: rgba(255, 255, 255, 0.85);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: var(--background);
+    color: #333;
+}
+
+
+.main-header {
+    background: var(--primary);
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.branding {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.branding h1 {
+    font-size: 22px;
+}
+
+.branding p {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+.filter-section {
+    background: white;
+    padding: 20px 40px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.filter-section input,
+.filter-section select {
+    padding: 10px 14px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    min-width: 220px;
+}
+
+main {
+    padding: 40px;
+}
+
+.events-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.event-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(6px);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+.event-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.event-tag {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.event-card button {
+    margin-top: 15px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.event-card button:hover {
+    background: var(--accent);
+}
+
+
+.pagination {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.pagination button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 0 8px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+footer {
+    background: var(--primary);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.socials a {
+    color: white;
+    font-size: 22px;
+    margin: 0 12px;
+}
+
+.socials a:hover {
+    color: var(--accent);
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Northview College | Campus Events</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+    <div class="branding">
+        <img src="https://via.placeholder.com/50" alt="Logo">
+        <div>
+            <h1>Northview College</h1>
+            <p>Campus Events & Experiences</p>
+        </div>
+    </div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Events</a>
+        <a href="#">Admissions</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+<section class="filter-section">
+    <input type="text" id="searchInput" placeholder="🔍 Search events by name or date">
+    <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Sports">Sports</option>
+        <option value="Workshop">Workshops</option>
+        <option value="Lecture">Guest Lectures</option>
+        <option value="Cultural">Cultural</option>
+    </select>
+    <select id="dateFilter">
+        <option value="All">Any Date</option>
+        <option value="Today">Today</option>
+        <option value="Week">This Week</option>
+    </select>
+</section>
+<main>
+    <div class="events-container" id="eventsContainer"></div>
+
+    <div class="pagination">
+        <button id="prevBtn">← Previous</button>
+        <button id="nextBtn">Next →</button>
+    </div>
+</main>
+<footer>
+    <div class="socials">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+    </div>
+    <p>📞 +1 234 567 890 | ✉ events@northview.edu</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
